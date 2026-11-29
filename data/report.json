@@ -1,27 +1,22 @@
 {
- "at": "2026-11-29T03:13:48.006Z",
+ "at": "2026-11-29T12:29:15.588Z",
  "mode": "normal",
  "errors": [],
  "days": 5,
  "fotmob": {
   "partidos": 240,
-  "leidos": 2,
+  "leidos": 1,
   "conDetalle": 2
  },
  "matches": 16,
- "newFinished": 2,
+ "newFinished": 1,
  "unmatchedPlayers": [
-  "Dixon Pereira (COQ)",
-  "Joshua Arancibia (COQ)",
-  "Gino Alfaro (COQ)",
-  "Joshua Arancibia (COQ, FotMob)",
-  "Gino Alfaro (COQ, FotMob)",
   "G Díaz (COL)",
   "Gedeón Díaz (COL, FotMob)"
  ],
  "unknownTeams": [],
- "detailedMatches": 2,
- "espnCalls": 12,
+ "detailedMatches": 1,
+ "espnCalls": 9,
  "seasonGames": 217,
- "seconds": 4
+ "seconds": 3
 }
