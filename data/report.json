@@ -1,22 +1,19 @@
 {
- "at": "2026-11-29T12:29:15.588Z",
+ "at": "2026-11-29T20:50:28.284Z",
  "mode": "normal",
  "errors": [],
  "days": 5,
  "fotmob": {
   "partidos": 240,
-  "leidos": 1,
+  "leidos": 0,
   "conDetalle": 2
  },
  "matches": 16,
- "newFinished": 1,
- "unmatchedPlayers": [
-  "G Díaz (COL)",
-  "Gedeón Díaz (COL, FotMob)"
- ],
+ "newFinished": 0,
+ "unmatchedPlayers": [],
  "unknownTeams": [],
- "detailedMatches": 1,
- "espnCalls": 9,
+ "detailedMatches": 0,
+ "espnCalls": 6,
  "seasonGames": 217,
- "seconds": 3
+ "seconds": 2
 }
