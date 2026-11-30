@@ -1,24 +1,16 @@
 {
- "at": "2026-11-30T02:38:42.950Z",
+ "at": "2026-11-30T13:22:22.856Z",
  "mode": "normal",
- "errors": [],
- "days": 6,
- "fotmob": {
-  "partidos": 240,
-  "leidos": 6,
-  "conDetalle": 8
- },
- "matches": 16,
- "newFinished": 6,
- "unmatchedPlayers": [
-  "Diego Antonio Cofré Núñez (UCH)",
-  "Martín Torrejón (HUA)",
-  "Martín Torrejón (HUA, FotMob)",
-  "Benjamín Pérez (OHI)"
+ "errors": [
+  "FotMob: FotMob https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL: HTTP 401"
  ],
+ "days": 6,
+ "matches": 16,
+ "newFinished": 0,
+ "unmatchedPlayers": [],
  "unknownTeams": [],
- "detailedMatches": 6,
- "espnCalls": 25,
+ "detailedMatches": 0,
+ "espnCalls": 7,
  "seasonGames": 223,
- "seconds": 8
+ "seconds": 7
 }
