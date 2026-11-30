@@ -126,13 +126,13 @@
   "last": 1776556800000
  },
  "372010": {
-  "apps": 4,
-  "min": 218,
+  "apps": 5,
+  "min": 229,
   "name": "Benjamín Pérez",
   "team": "OHI",
   "jersey": "34",
   "pos": null,
-  "last": 1794178800000
+  "last": 1795995000000
  },
  "381141": {
   "apps": 5,
@@ -333,13 +333,13 @@
   "last": 1775334600000
  },
  "420936": {
-  "apps": 1,
-  "min": 4,
+  "apps": 2,
+  "min": 61,
   "name": "Martín Torrejón",
   "team": "HUA",
   "jersey": "51",
-  "pos": null,
-  "last": 1775520000000
+  "pos": 3,
+  "last": 1795986000000
  },
  "422202": {
   "apps": 1,
@@ -385,6 +385,15 @@
   "jersey": "52",
   "pos": null,
   "last": 1786215600000
+ },
+ "3112746": {
+  "apps": 1,
+  "min": 16,
+  "name": "Diego Antonio Cofré Núñez",
+  "team": "UCH",
+  "jersey": "38",
+  "pos": null,
+  "last": 1795986000000
  },
  "3112916": {
   "apps": 1,
