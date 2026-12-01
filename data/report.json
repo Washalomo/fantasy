@@ -1,21 +1,16 @@
 {
- "at": "2026-12-01T04:09:34.024Z",
+ "at": "2026-12-01T23:02:26.453Z",
  "mode": "normal",
- "errors": [],
- "days": 5,
- "fotmob": {
-  "partidos": 240,
-  "leidos": 4,
-  "conDetalle": 8
- },
- "matches": 16,
- "newFinished": 4,
- "unmatchedPlayers": [
-  "Benjamín Pérez (OHI)"
+ "errors": [
+  "FotMob: FotMob https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL: HTTP 401"
  ],
+ "days": 5,
+ "matches": 16,
+ "newFinished": 0,
+ "unmatchedPlayers": [],
  "unknownTeams": [],
- "detailedMatches": 4,
- "espnCalls": 18,
+ "detailedMatches": 0,
+ "espnCalls": 6,
  "seasonGames": 223,
- "seconds": 4
+ "seconds": 7
 }
