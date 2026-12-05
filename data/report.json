@@ -1,16 +1,16 @@
 {
- "at": "2026-12-03T19:55:27.358Z",
+ "at": "2026-12-05T02:01:57.608Z",
  "mode": "normal",
  "errors": [
   "FotMob: FotMob https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL: HTTP 401"
  ],
- "days": 4,
+ "days": 3,
  "matches": 8,
  "newFinished": 0,
  "unmatchedPlayers": [],
  "unknownTeams": [],
  "detailedMatches": 0,
- "espnCalls": 5,
+ "espnCalls": 4,
  "seasonGames": 223,
  "seconds": 7
 }
