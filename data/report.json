@@ -1,20 +1,16 @@
 {
- "at": "2026-12-06T00:54:14.656Z",
+ "at": "2026-12-06T08:45:02.968Z",
  "mode": "normal",
  "errors": [
   "FotMob: FotMob https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL: HTTP 401"
  ],
  "days": 3,
  "matches": 8,
- "newFinished": 4,
- "unmatchedPlayers": [
-  "Sebastián Melgarejo (HUA)",
-  "Martín Torrejón (HUA)",
-  "Albert Gómez (PAL)"
- ],
+ "newFinished": 0,
+ "unmatchedPlayers": [],
  "unknownTeams": [],
  "detailedMatches": 0,
- "espnCalls": 16,
+ "espnCalls": 4,
  "seasonGames": 227,
- "seconds": 8
+ "seconds": 6
 }
