@@ -180,13 +180,13 @@
   "last": 1769979600000
  },
  "399325": {
-  "apps": 3,
-  "min": 67,
+  "apps": 4,
+  "min": 112,
   "name": "Sebastián Melgarejo",
   "team": "HUA",
   "jersey": "38",
-  "pos": 2,
-  "last": 1785706200000
+  "pos": null,
+  "last": 1796504400000
  },
  "399328": {
   "apps": 2,
@@ -306,13 +306,13 @@
   "last": 1773617400000
  },
  "418390": {
-  "apps": 5,
-  "min": 16,
+  "apps": 6,
+  "min": 46,
   "name": "Albert Gómez",
   "team": "PAL",
   "jersey": "13",
   "pos": null,
-  "last": 1789254000000
+  "last": 1796504400000
  },
  "419020": {
   "apps": 3,
@@ -333,13 +333,13 @@
   "last": 1775334600000
  },
  "420936": {
-  "apps": 2,
-  "min": 61,
+  "apps": 3,
+  "min": 106,
   "name": "Martín Torrejón",
   "team": "HUA",
   "jersey": "51",
-  "pos": 3,
-  "last": 1795986000000
+  "pos": null,
+  "last": 1796504400000
  },
  "422202": {
   "apps": 1,
