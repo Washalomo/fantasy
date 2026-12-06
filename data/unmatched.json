@@ -143,6 +143,15 @@
   "pos": 1,
   "last": 1778889600000
  },
+ "381147": {
+  "apps": 1,
+  "min": 30,
+  "name": "Martín Contreras",
+  "team": "UC",
+  "jersey": "47",
+  "pos": null,
+  "last": 1796569200000
+ },
  "381680": {
   "apps": 5,
   "min": 148,
@@ -288,13 +297,13 @@
   "last": 1781386200000
  },
  "418357": {
-  "apps": 5,
-  "min": 76,
+  "apps": 6,
+  "min": 138,
   "name": "Francisco Herrera",
   "team": "UDC",
   "jersey": "34",
-  "pos": null,
-  "last": 1794178800000
+  "pos": 2,
+  "last": 1796569200000
  },
  "418385": {
   "apps": 3,
