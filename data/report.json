@@ -1,19 +1,32 @@
 {
- "at": "2026-12-06T17:47:34.984Z",
+ "at": "2026-12-07T00:06:14.192Z",
  "mode": "normal",
  "errors": [
   "FotMob: FotMob https://www.fotmob.com/api/data/leagues?id=273&ccode3=CHL: HTTP 401"
  ],
- "days": 3,
+ "days": 4,
  "matches": 8,
- "newFinished": 1,
+ "newFinished": 3,
  "unmatchedPlayers": [
-  "Francisco Herrera (UDC)",
-  "Martín Contreras (UC)"
+  "Matías Moya (COL)",
+  "Sebastian Vega (COL)",
+  "Vicente Martínez (COL)",
+  "Felipe Raipán (COL)",
+  "Vicente Rivas (COL)",
+  "Maikel Jhoan Peña Mera (COL)",
+  "Benjamín Pérez (OHI)",
+  "Joshua Arancibia (COQ)",
+  "Gino Alfaro (COQ)",
+  "Diego Adriano Calderon Delgado (COQ)",
+  "Ythans Emilio Blanco Aguilera (COQ)",
+  "Salvador Marcel Muñoz Bizien (COQ)",
+  "Agustin Korn (UCH)",
+  "Andher Benyamin González Herrera (UCH)",
+  "Maximiliano Fernández (ULC)"
  ],
  "unknownTeams": [],
  "detailedMatches": 0,
- "espnCalls": 7,
- "seasonGames": 228,
+ "espnCalls": 14,
+ "seasonGames": 231,
  "seconds": 7
 }
